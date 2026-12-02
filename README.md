@@ -19,15 +19,22 @@ Intelligent platform for chemists, biologists, and pharmaceutical scientists: de
 
 ## Quick start
 
-```bash
-# 1. Infrastructure
-docker compose up -d
+From the repository root, start the infrastructure:
 
-# 2. Backend
+```bash
+docker compose up -d
+```
+
+In one terminal, start the backend from the repository root and leave it running:
+
+```bash
 cd backend
 dotnet run --project src/Experimento.WebApi
+```
 
-# 3. Frontend
+In another terminal, start the frontend from the repository root:
+
+```bash
 cd frontend
 npm install
 npm run dev
