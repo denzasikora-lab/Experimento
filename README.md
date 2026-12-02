@@ -54,7 +54,11 @@ With `Ai__Provider=none` the system runs fully offline: heuristic predictions wo
 
 ## Tests
 
+From the repository root, run:
+
 ```bash
-cd backend && dotnet test
-cd frontend && npm run test
+(cd backend && dotnet test)
+(cd frontend && npm run test)
 ```
+
+Each command runs in its own subshell, so both can be run in sequence without changing the current directory.
